@@ -1,0 +1,106 @@
+:root {
+    --primary-color: #2A2F35;
+    --accent-color: #FF5A5F;
+    --bg-light: #F8F9FA;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--primary-color);
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+}
+
+/* Navbar Customization */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #eee;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: var(--primary-color) !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--accent-color) !important;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 160px 0 100px 0;
+    background: radial-gradient(circle at 90% 10%, #ffeef0 0%, #ffffff 60%);
+}
+
+.btn-accent {
+    background-color: var(--accent-color);
+    color: white;
+    font-weight: 600;
+    padding: 12px 30px;
+    border-radius: 8px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-accent:hover {
+    background-color: #e0484d;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Interactive Visual Box */
+#interactiveBox {
+    cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+/* Portfolio Cards */
+.portfolio-card {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.card-img-placeholder {
+    height: 240px;
+    background: #e9ecef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6c757d;
+    font-weight: 600;
+}
+
+/* Dynamic Counter Section */
+.stats-section {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 80px 0;
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+/* Footer */
+footer {
+    background-color: #111;
+    color: #aaa;
+    padding: 40px 0;
+}
